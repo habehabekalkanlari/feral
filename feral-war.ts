@@ -54,7 +54,7 @@ const mac=(av:number[],avci:number[],lab:Labirent)=>{
       Math.sign(ax-x),Math.sign(ay-y),...duvarlar(lab,x,y)];
     [x,y]=hareket(lab,x,y,karar(av,fAv,x,y,zAv));
     yol.push([x,y]);
-    if(adim%2===1){
+    if(adim%3===2){
       zAvci.set(`${ax},${ay}`,(zAvci.get(`${ax},${ay}`)??0)+1);
       const fAvci=[Math.sign(x-ax),Math.sign(y-ay),...duvarlar(lab,ax,ay)];
       [ax,ay]=hareket(lab,ax,ay,karar(avci,fAvci,ax,ay,zAvci));
